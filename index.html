@@ -1,170 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="diseño y js/style.css">
-    <title>Portafolio</title>
+    <title>JeanP.Dev | Portafolio</title>
 </head>
 <body>
-<header>
-    <nav class="navbar">
-        <div class="header-content">
-            <div class="logo">JeanP.Dev</div>
-
-            <div class="hamburger" id="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
+    <!-- HEADER Y NAVEGACIÓN -->
+    <header id="header">
         <nav class="navbar">
-            <ul class="nav-links" id="navLinks">
-                <li><button onclick="scrollToSection('sobre-mi')">Sobre mí</button></li>
-                <li><button onclick="scrollToSection('habilidades')">Habilidades</button></li>
-                <li><button onclick="scrollToSection('proyectos')">Proyectos</button></li>
-                <li><button onclick="scrollToSection('certificados')">Certificados</button></li>
-                <li><button onclick="scrollToSection('contactos')">Contactos</button></li>
-            </ul>
+            <div class="header-content">
+                <div class="logo">JeanP.Dev</div>
+
+                <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><button onclick="scrollToSection('sobre-mi')">Sobre mí</button></li>
+                    <li><button onclick="scrollToSection('habilidades')">Habilidades</button></li>
+                    <li><button onclick="scrollToSection('proyectos')">Proyectos</button></li>
+                    <li><button onclick="scrollToSection('certificados')">Certificados</button></li>
+                    <li><button onclick="scrollToSection('contactos')">Contactos</button></li>
+                </ul>
+            </div>
         </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <!-- FONDO CÓSMICO Y AGUJERO NEGRO -->
+        <div class="cosmic-background" aria-hidden="true">
+            <div class="black-hole">
+                <div class="black-hole__nebula"></div>
+                <div class="black-hole__disk"></div>
+                <div class="black-hole__lensing"></div>
+                <div class="black-hole__horizon"></div>
+                <div class="black-hole__foreground"></div>
+            </div>
+        </div>
+
+        <!-- SOBRE MÍ -->
+        <section id="sobre-mi">
+            <div class="container">
+                <h1>Hola, soy<br><span>Jean Paul Sarria Suaza</span></h1>
+                <p>
+                    Soy desarrollador de Software y páginas web desde el 2024,
+                    apasionado por crear softwares dinámicos, útiles y con interfaces bonitas.
+                </p>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <div class="container">
+                <h2>Habilidades</h2>
+
+                <div class="iconos">
+                    <div class="skill-item">
+                        <img src="https://logospng.org/download/html-5/logo-html-5-1536.png" alt="HTML5" class="mi-img">
+                        <span class="skill-name">HTML5</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <img src="https://logospng.org/download/css-3/logo-css-3-2048.png" alt="CSS3" class="mi-img">
+                        <span class="skill-name">CSS3</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <img src="https://freepngdesign.com/content/uploads/images/javascript-logo-7539.png" alt="JavaScript" class="mi-img">
+                        <span class="skill-name">JavaScript</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <img src="https://cdn.iconscout.com/icon/free/png-256/python-3521655-2945099.png" alt="Python" class="mi-img">
+                        <span class="skill-name">Python</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="Python" class="mi-img">
+                        <span class="skill-name">PHP</span>
+                    </div>
+
+                    <div class="skill-item">
+                        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="Python" class="mi-img">
+                        <span class="skill-name">SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROYECTOS -->
+        <section id="proyectos">
+            <div class="container">
+                <h2>Proyectos</h2>
+
+                <div class="grid-proyectos">
+
+                    <!-- PORTAFOLIO PERSONAL -->
+                    <div class="proyecto">
+                        <img src="imagenes/portaweb.png" alt="Portafolio personal" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Portafolio Personal</h3>
+                            <p>Mi portafolio profesional.<br>Desarrollado con:<br>HTML, CSS y JavaScript.</p>
+                        </div>
+                    </div>
+
+                    <!-- COBRAPP -->
+                    <div class="proyecto">
+                        <img src="imagenes/CobrApp.png" alt="CobrApp" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>CobrApp</h3>
+                            <p>Web para gestionar préstamos.<br>Desarrollado con:<br>HTML, CSS y JavaScript.<br>Bases de datos: SQL.</p>
+                        </div>
+                    </div>
+
+                    <!-- LAVA AUTOS -->
+                    <div class="proyecto">
+                        <img src="imagenes/lavadero.png" alt="Lava Autos" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Lava Autos</h3>
+                            <p>Web para un lavadero.<br>Desarrollado con:<br>HTML, CSS, JavaScript y PHP.<br>Bases de datos: SQL.</p>
+                        </div>
+                    </div>
+
+                    <!-- VELZARD -->
+                    <div class="proyecto">
+                        <img src="imagenes/velzard.png" alt="Velzard" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Velzard</h3>
+                            <p>Proyecto personal Velzard.<br>Desarrollado con:<br>HTML, CSS y JavaScript.</p>
+                            <a href="https://jpaulss.github.io/Velzardsite/">Visitar</a>
+                        </div>
+                    </div>
+
+                    <div class="proyecto">
+                        <img src="imagenes/campanella.png" alt="campanella" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Menú Campanella</h3>
+                            <p>Menú virtual</p>
+                            <p>Desarrollado con:</p>
+                            <p>HTML, CSS, JavaScript, PHP.</p>
+                            <p>Base de datos: SQL</p>
+                            <a href="https://campanella.page.gd/">Visitar</a>
+                        </div>
+                    </div>
+
+                    <div class="proyecto">
+                        <img src="imagenes/zetaa.png" alt="zeta barber" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Zeta Barber Studio</h3>
+                            <p>Gestionar turnos para barberia</p>
+                            <p>Desarrollado con:</p>
+                            <p>HTML, CSS, JavaScript, PHP.</p>
+                            <p>Base de datos: SQL</p>
+                            <a href="https://zetabarber.page.gd/">Visitar</a>
+                        </div>
+                    </div>
+
+                    <div class="proyecto">
+                        <img src="imagenes/lulito.png" alt="lulito" class="proyecto-img">
+                        <div class="proyecto-content">
+                            <h3>Lulito Jamaiquino</h3>
+                            <p>Menú virtual</p>
+                            <p>Desarrollado con:</p>
+                            <p>HTML, CSS y JavaScript.</p>
+                            <a href="https://lulito.wuaze.com/">Visitar</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICADOS -->
+        <section id="certificados">
+            <div class="container">
+                <h2>Certificados</h2>
+
+                <div class="grid-certificados">
+                    <div class="certificado-card" role="button" tabindex="0" onclick="openModal(0)" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openModal(0); }">
+                        <div class="certificado-preview">
+                            <img src="imagenes/descarga.png" alt="Certificado de desarrollo con IA">
+                        </div>
+                        <h3>Desarrollo con IA</h3>
+                        <p>Certificado de desarrollo con Inteligencia Artificial.</p>
+                    </div>
+
+                    <!-- AGREGAR MÁS CERTIFICADOS AQUÍ -->
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTOS -->
+        <section id="contactos">
+            <div class="container">
+                <h2>Contactos</h2>
+                <p>¿Interesado en trabajar juntos? ¡No dudes en contactarme!</p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p>Suazajeanpaul747@gmail.com</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <h3>Teléfono</h3>
+                        <p>3186244937</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">🐙</div>
+                        <h3>GitHub</h3>
+                        <p>github.com/JPaulSS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+        <section id="wsap">
+            <div>
+                <a href="https://wa.me/573186244937?text=Hola%20Jean%20Paul,%20me%20interesa%20trabajar%20contigo." target="_blank" rel="noopener noreferrer" class="whatsapp-float">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="Contactar por WhatsApp" class="whatsapp-icon">
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE CERTIFICADOS -->
+    <div id="certificadoModal" class="modal">
+        <div class="modal-content">
+            <button type="button" class="close" aria-label="Cerrar certificado" onclick="closeModal()">&times;</button>
+            <button class="nav-button prev" aria-label="Certificado anterior" onclick="changeSlide(-1)">❮</button>
+            <iframe id="pdfViewer" title="Vista del certificado" src="about:blank"></iframe>
+            <button class="nav-button next" aria-label="Certificado siguiente" onclick="changeSlide(1)">❯</button>
+        </div>
     </div>
-</header>
 
-<main>
-    <section id="sobre-mi">
-        <div class="container">
-            <h2>Hola, soy<br>Jean Paul Sarria Suaza</h2>
-            <p>Soy desarrollador de Software y páginas web desde el 2024, apasionado por crear softwares dinámicos, útiles y con interfaces bonitas.</p>
-        </div>
-    </section>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy;2025 - 2026 Jean Paul Sarria Suaza. Todos los derechos reservados.</p>
+    </footer>
 
-    <section id="habilidades">
-        <div class="container">
-            <h2>Habilidades</h2>
-            <div class="iconos">
-                <div class="skill-item">
-                    <img src="https://logospng.org/download/html-5/logo-html-5-1536.png" alt="HTML5" class="mi-img">
-                    <span class="skill-name">HTML5</span>
-                </div>
-                <div class="skill-item">
-                    <img src="https://logospng.org/download/css-3/logo-css-3-2048.png" alt="CSS3" class="mi-img">
-                    <span class="skill-name">CSS3</span>
-                </div>
-                <div class="skill-item">
-                    <img src="https://freepngdesign.com/content/uploads/images/javascript-logo-7539.png" alt="JavaScript" class="mi-img">
-                    <span class="skill-name">JavaScript</span>
-                </div>
-                <div class="skill-item">
-                    <img src="https://cdn.iconscout.com/icon/free/png-256/python-3521655-2945099.png" alt="Python" class="mi-img">
-                    <span class="skill-name">Python</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="proyectos">
-        <div class="container">
-            <h2>Proyectos</h2>
-            <div class="grid-proyectos">
-                <div class="proyecto">
-                    <img src="imagenes/portajean.png" alt="portafolio" class="proyecto-img">
-                    <div class="proyecto-content">
-                        <h3>Portafolio Personal</h3>
-                        <p>Mi portafolio profesional.<br>Desarrollado con:<br>Html, Css y JavaScript.</p>
-                    </div>
-                </div>
-                <div class="proyecto">
-                    <img src="imagenes/CobrApp.png" alt="cobrapp" class="proyecto-img">
-                    <div class="proyecto-content">
-                        <h3>CobrApp</h3>
-                        <p>Web para gestionar prestamos.<br>Desarrollado con:<br>Html, Css y JavaScript. <br>Bases de datos: JSON</p>
-                    </div>
-                </div>
-                <div class="proyecto">
-                    <img src="imagenes/lavadero.png" alt="lavadero" class="proyecto-img">
-                    <div class="proyecto-content">
-                        <h3>Lava Autos</h3>
-                        <p>Web de un lavadero.<br>Desarrollado con: <br>Html, Css, JavaScript y php. <br>Bases de Datos: SQL</p>
-                        <a href="https://lavaautos.great-site.net/">Visitar</a>
-                    </div>
-                </div>
-                <div class="proyecto">
-                    <img src="imagenes/velzard.png" alt="velzard" class="proyecto-img">
-                    <div class="proyecto-content">
-                        <h3>Velzard</h3>
-                        <p>Proyecto Velzard. <br>Desarrollado con: <br>Html, Css y JavaScript.</p>
-                        <a href="https://jpaulss.github.io/Velzardsite/">Visitar</a>
-                    </div>
-                </div>
-                <!--aca los otros proyectos-->
-            </div>
-        </div>
-    </section>
-
-    <section id="certificados">
-        <div class="container">
-            <h2>Certificados</h2>
-            <div class="grid-certificados">
-                <div class="certificado-card" onclick="openModal(0)">
-                    <div class="certificado-preview">
-                        <img src="imagenes/descarga.png" alt="imagene">
-                    </div>
-                    <h3>Desarrollo con IA</h3>
-                    <p>Certificado de desarrollo con Inteligencia Artificial</p>
-                </div>
-                <!-- los otros aca-->
-            </div>
-        </div>
-
-        <div id="certificadoModal" class="modal">
-            <div class="modal-content">
-                <span class="close" onclick="closeModal()">&times;</span>
-                <button class="nav-button prev" onclick="changeSlide(-1)">❮</button>
-                <iframe id="pdfViewer" src="" frameborder="0"></iframe>
-                <button class="nav-button next" onclick="changeSlide(1)">❯</button>
-            </div>
-        </div>
-    </section>
-
-    <section id="contactos">
-        <div class="container">
-            <h2>Contactos</h2>
-            <p>¿Interesado en trabajar juntos? ¡No dudes en contactarme!</p>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <div class="contact-icon">📧</div>
-                    <h3>Email</h3>
-                    <p>Suazajeanpaul747@gmail.com</p>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">📱</div>
-                    <h3>Telefono</h3>
-                    <p>3186244937</p>
-                </div>
-                <div class="contact-item">
-                    <div class="contact-icon">🐙</div>
-                    <h3>GitHub</h3>
-                    <p>github.com/JPaulSS</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="wsap">
-        <div>
-            <a href="https://wa.me/573186244937?text=Hola%20Jean%20Paul,%20me%20interesa%20trabajar%20contigo." 
-            target="_blank"
-            class="whatsapp-float"
-            ><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" class="whatsapp-icon"></a>
-        </div>
-    </section>
-</main>
-
-<footer>
-    <p>&copy;2025 - 2026 Jean Paul Sarria Suaza. Todos los derechos reservados.</p>
-</footer>
-
-<script src="diseño y js/script.js"></script>
+    <!-- JAVASCRIPT -->
+    <script src="diseño y js/script.js"></script>
 
 </body>
+
 </html>

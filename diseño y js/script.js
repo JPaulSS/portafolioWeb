@@ -12,19 +12,28 @@ window.addEventListener('scroll', function() {
     }
 });
 
-const sections = document.querySelectorAll('section');
-const navButtons = document.querySelectorAll('nav button');
+
+// Detectar la sección visible y activar su botón de navegación
+
+const sections = document.querySelectorAll('main section:not(#wsap)');
+const navButtons = document.querySelectorAll('.nav-links button');
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             const sectionId = entry.target.id;
-            navButtons.forEach(btn => btn.classList.remove('nav-active'));
-            
-            const activeBtn = Array.from(navButtons).find(btn => 
-                btn.onclick.toString().includes(sectionId)
+
+            navButtons.forEach(btn => {
+                btn.classList.remove('nav-active');
+            });
+
+            const activeBtn = Array.from(navButtons).find(btn =>
+                btn.getAttribute('onclick')?.includes(sectionId)
             );
-            if (activeBtn) activeBtn.classList.add('nav-active');
+
+            if (activeBtn) {
+                activeBtn.classList.add('nav-active');
+            }
         }
     });
 }, { threshold: 0.7 });
