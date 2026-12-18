@@ -3,16 +3,6 @@ function scrollToSection(sectionID) {
     element.scrollIntoView({ behavior: 'smooth'});
 }
 
-window.addEventListener('scroll', function() {
-    const header = document.getElementById('header');
-    if (window.scrollY > 100) {
-        header.style.background = 'rgba(0, 0, 0, 0.9)';
-    } else {
-        header.style.background = 'rgba(255, 255, 255, 0.1)'
-    }
-});
-
-
 // Detectar la sección visible y activar su botón de navegación
 
 const sections = document.querySelectorAll('main section:not(#wsap)');
